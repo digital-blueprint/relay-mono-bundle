@@ -404,16 +404,16 @@
         },
         {
             "name": "api-platform/metadata",
-            "version": "v5.0.11",
+            "version": "v5.0.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/api-platform/metadata.git",
-                "reference": "7fbd1bbf64f5282d4d3ff8d7fa2aace69e7e44d0"
+                "reference": "e753d0d62630e3fad459042597e3325eda2b99bd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/api-platform/metadata/zipball/7fbd1bbf64f5282d4d3ff8d7fa2aace69e7e44d0",
-                "reference": "7fbd1bbf64f5282d4d3ff8d7fa2aace69e7e44d0",
+                "url": "https://api.github.com/repos/api-platform/metadata/zipball/e753d0d62630e3fad459042597e3325eda2b99bd",
+                "reference": "e753d0d62630e3fad459042597e3325eda2b99bd",
                 "shasum": ""
             },
             "require": {
@@ -428,7 +428,7 @@
             "require-dev": {
                 "api-platform/json-schema": "^5.0",
                 "api-platform/openapi": "^5.0",
-                "api-platform/state": "^5.0",
+                "api-platform/state": "^5.0.11",
                 "phpspec/prophecy-phpunit": "^2.2",
                 "phpstan/phpdoc-parser": "^1.29 || ^2.0",
                 "phpunit/phpunit": "^11.5 || ^12.2 || ^13.0",
@@ -496,14 +496,14 @@
                 "swagger"
             ],
             "support": {
-                "source": "https://github.com/api-platform/metadata/tree/v5.0.11"
+                "source": "https://github.com/api-platform/metadata/tree/v5.0.14"
             },
-            "time": "2026-12-01T16:25:34+00:00",
-            "published-time": "2026-12-04T18:30:18+00:00"
+            "time": "2026-12-11T10:35:46+00:00",
+            "published-time": "2026-12-11T11:47:38+00:00"
         },
         {
             "name": "api-platform/openapi",
-            "version": "v5.0.11",
+            "version": "v5.0.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/api-platform/openapi.git",
@@ -588,10 +588,10 @@
                 "swagger"
             ],
             "support": {
-                "source": "https://github.com/api-platform/openapi/tree/v5.0.11"
+                "source": "https://github.com/api-platform/openapi/tree/v5.0.14"
             },
             "time": "2026-12-01T15:43:53+00:00",
-            "published-time": "2026-12-04T18:30:48+00:00"
+            "published-time": "2026-12-11T11:48:06+00:00"
         },
         {
             "name": "api-platform/serializer",
@@ -690,7 +690,7 @@
         },
         {
             "name": "api-platform/state",
-            "version": "v5.0.11",
+            "version": "v5.0.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/api-platform/state.git",
@@ -783,10 +783,10 @@
                 "swagger"
             ],
             "support": {
-                "source": "https://github.com/api-platform/state/tree/v5.0.11"
+                "source": "https://github.com/api-platform/state/tree/v5.0.14"
             },
             "time": "2026-12-02T20:30:52+00:00",
-            "published-time": "2026-12-04T18:29:45+00:00"
+            "published-time": "2026-12-11T11:47:06+00:00"
         },
         {
             "name": "api-platform/symfony",
